@@ -34,15 +34,6 @@ Practicar:
 - Organización de una landing page
 
 
----
-
-## 🚀 Cómo verlo
-
-Podés ver el proyecto desde GitHub:
-
-👉 https://github.com/TU-USUARIO/TU-REPO
-
----
 
 ## 💡 Aprendizajes
 
